@@ -1,0 +1,5 @@
+site_name: ansible-collection-ghdl-2
+plugins:
+  - techdocs-core
+nav:
+  - Index: sample.md
